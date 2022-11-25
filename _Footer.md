@@ -24,6 +24,7 @@ project:
    ```bash
    cd cnn-winforms/
    dotnet-format './' --folder --check --verbosity diagnostic
+   dotnet-format . --check # to automatic format code
    dotnet build
    dotnet test
    ```
